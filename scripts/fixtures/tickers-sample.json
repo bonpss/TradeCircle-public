@@ -1,0 +1,10 @@
+[
+  { "symbol": "BN", "name": "Brookfield Corporation", "type": "stock", "exchangeShortName": "NYSE" },
+  { "symbol": "BAM", "name": "Brookfield Asset Management Ltd.", "type": "stock", "exchangeShortName": "NYSE" },
+  { "symbol": "AAPL", "name": "Apple Inc.", "type": "stock", "exchangeShortName": "NASDAQ" },
+  { "symbol": "TSLA", "name": "Tesla, Inc.", "type": "stock", "exchangeShortName": "NASDAQ" },
+  { "symbol": "MC.PA", "name": "LVMH Moet Hennessy Louis Vuitton SE", "type": "stock", "exchangeShortName": "PAR" },
+  { "symbol": "SAP", "name": "SAP SE", "type": "stock", "exchangeShortName": "XETRA" },
+  { "symbol": "XYZ", "name": "Some Obscure Fund", "type": "etf", "exchangeShortName": "NASDAQ" },
+  { "symbol": "ABC", "name": "Some Unlisted Market Stock", "type": "stock", "exchangeShortName": "SHENZHEN" }
+]
